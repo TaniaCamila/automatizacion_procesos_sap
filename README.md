@@ -200,6 +200,14 @@ Cada etapa se cerró con documentación, pruebas y evidencias de control. En par
 
 Las actividades posteriores se incorporarán cuando hayan sido efectivamente desarrolladas y validadas. No se modifican ni simulan fechas de commits anteriores.
 
+## Licencia
+
+Copyright © 2026 Tania Herrera y Camila Armijo.
+
+La versión académica y sanitizada de este proyecto se distribuye bajo los términos de la **GNU General Public License, versión 3 (GPL-3.0)**. Se permite usar, estudiar, modificar y redistribuir el código conforme a las condiciones de dicha licencia. Las obras derivadas deberán conservar la misma licencia y mantener disponible su código fuente.
+
+La licencia no concede derechos sobre las marcas, logotipos, información corporativa, datos operacionales ni otros activos pertenecientes a ENEL o a terceros. El repositorio no incluye credenciales, datos reales ni información confidencial de la organización. Consulta el archivo [`LICENSE`](LICENSE) para conocer los términos completos.
+
 ## Estado actual
 
 La automatización se encuentra funcional y en operación controlada. Actualmente:
