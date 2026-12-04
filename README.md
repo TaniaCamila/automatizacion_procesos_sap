@@ -175,14 +175,14 @@ Notas operativas:
 
 ## Metodología de trabajo
 
-El proyecto se gestionó mediante un **enfoque híbrido**, que combinó una planificación documental predictiva con una construcción incremental de la solución.
+El proyecto se gestionó mediante un **enfoque híbrido Agile-Waterfall**. La estructura general se mantuvo en cascada, con etapas, hitos y documentación formal; de manera complementaria, se utilizó Kanban para organizar y visualizar las tareas operativas durante el desarrollo.
 
-Para la especificación se utilizaron los artefactos de la versión en cascada proporcionada por el docente: el Documento de Requerimientos Simplificado y el Documento de Diseño. Estos entregables permitieron establecer el alcance, las interfaces, la arquitectura y los criterios de validación necesarios para la continuidad técnica y operativa.
+La estructura en cascada comprendió levantamiento de requerimientos, análisis y diseño, desarrollo, integración, pruebas y validación, e implementación. Para la especificación se utilizaron los artefactos de la versión en cascada proporcionada por el docente: el Documento de Requerimientos Simplificado y el Documento de Diseño. Estos entregables permitieron establecer el alcance, las interfaces, la arquitectura y los criterios de aceptación necesarios para la continuidad técnica y operativa.
 
-Durante la construcción, las capacidades se incorporaron progresivamente: extracción desde SAP FBL1N, validación, procesamiento, generación de matrices y reportes, publicación, notificación y controles operativos. El control técnico se apoyó en prácticas de ingeniería y operación alineadas con DevOps:
+Cada etapa se cerró con documentación, pruebas y evidencias de control. En paralelo, el tablero Kanban permitió priorizar tareas, visualizar su estado y gestionar el trabajo diario sin incorporar sprints, product backlog ni retrospectivas formales, ya que no se utilizó Scrum. La construcción abarcó la extracción desde SAP FBL1N, validación, procesamiento, generación de matrices y reportes, publicación, notificación y controles operativos. El control técnico se apoyó en las siguientes prácticas de ingeniería y operación:
 
 - Los requisitos y el diseño constituyeron la línea base documental del proyecto.
-- Cada capacidad se integró mediante incrementos funcionales y verificables.
+- Cada componente se integró y verificó dentro de la etapa correspondiente.
 - Se aplicaron pruebas y validaciones antes de incorporar cambios a la solución.
 - Git y GitHub mantuvieron la trazabilidad y el control de versiones.
 - Los despliegues se realizaron de manera controlada, con respaldos y mecanismos de recuperación.
