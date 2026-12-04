@@ -175,15 +175,18 @@ Notas operativas:
 
 ## Metodología de trabajo
 
-El equipo utiliza un enfoque híbrido de **Kanban y DevOps**, con desarrollo iterativo e incremental.
+El proyecto se gestionó mediante un **enfoque híbrido**, que combinó una planificación documental predictiva con una construcción incremental de la solución.
 
-- Las actividades se organizan por prioridad y estado.
-- Cada funcionalidad se implementa en incrementos verificables.
-- Se aplican pruebas antes de integrar cambios.
-- Git y GitHub mantienen trazabilidad y control de versiones.
-- Los despliegues se realizan de forma controlada, con respaldos y validaciones.
-- Los estados y logs permiten auditar cada ejecución.
-- La retroalimentación de usuarios se incorpora en iteraciones posteriores.
+Para la especificación se utilizaron los artefactos de la versión en cascada proporcionada por el docente: el Documento de Requerimientos Simplificado y el Documento de Diseño. Estos entregables permitieron establecer el alcance, las interfaces, la arquitectura y los criterios de validación necesarios para la continuidad técnica y operativa.
+
+Durante la construcción, las capacidades se incorporaron progresivamente: extracción desde SAP FBL1N, validación, procesamiento, generación de matrices y reportes, publicación, notificación y controles operativos. El control técnico se apoyó en prácticas de ingeniería y operación alineadas con DevOps:
+
+- Los requisitos y el diseño constituyeron la línea base documental del proyecto.
+- Cada capacidad se integró mediante incrementos funcionales y verificables.
+- Se aplicaron pruebas y validaciones antes de incorporar cambios a la solución.
+- Git y GitHub mantuvieron la trazabilidad y el control de versiones.
+- Los despliegues se realizaron de manera controlada, con respaldos y mecanismos de recuperación.
+- Los estados, registros y evidencias permitieron auditar cada ejecución.
 
 ## Cronología del proyecto
 
